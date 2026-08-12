@@ -13,7 +13,7 @@ This project is an end-to-end exploratory data analysis of Spotify's weekly Top 
 ## Repo Structure
 
 ```
-├── Midterm_Project_Portfolio.ipynb   # main analysis notebook
+├── spotify.ipynb   # main analysis notebook
 ├── data/
 │   ├── weekly_charts.csv             # raw weekly top-200 chart data
 │   └── songs.csv                     # cleaned, deduplicated song-level data
@@ -26,6 +26,6 @@ This project is an end-to-end exploratory data analysis of Spotify's weekly Top 
 
 1. Clone this repo (or download it as a ZIP)
 2. Make sure `data/` and `images/` stay in the same folder as the notebook
-3. Open `Midterm_Project_Portfolio.ipynb` in Jupyter and run all cells top to bottom
+3. Open `spotify.ipynb` in Jupyter and run all cells top to bottom
 
 **Note:** the interactive song-explorer widget in Section 4 uses `ipywidgets` and only renders in a live Jupyter session — it won't display on GitHub's static notebook viewer.
